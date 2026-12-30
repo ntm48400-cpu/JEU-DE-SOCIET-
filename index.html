@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="BOARDVERSE : encyclopédie des jeux de société">
+  <title>BOARDVERSE | Ultimate Database</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <a href="#" class="logo">BOARD<span>VERSE</span></a>
+
+  <nav>
+    <a href="#home">Accueil</a>
+    <a href="#catalogue">Catalogue</a>
+    <a href="#categories">Catégories</a>
+  </nav>
+
+  <button class="nav-button" id="themeButton">☾</button>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <span class="eyebrow">ULTIMATE BOARD GAME DATABASE</span>
+    <h1>Explorez le monde<br>des <span>jeux de société.</span></h1>
+
+    <p>
+      Découvrez les mécaniques, les règles,
+      les univers et les caractéristiques
+      de milliers de jeux.
+    </p>
+
+    <a href="#catalogue" class="main-button">
+      Explorer le catalogue →
+    </a>
+  </div>
+
+  <div class="hero-decoration">🎲</div>
+</section>
+
+<section class="statistics">
+  <div><strong id="gameCount">0</strong><span>Jeux référencés</span></div>
+  <div><strong>12</strong><span>Catégories</span></div>
+  <div><strong>∞</strong><span>Découvertes</span></div>
+</section>
+
+<main>
+
+<section id="catalogue" class="catalogue">
+
+  <div class="section-heading">
+    <div>
+      <span class="eyebrow">DISCOVER</span>
+      <h2>Catalogue des jeux</h2>
+    </div>
+    <span id="resultsCount">0 résultats</span>
+  </div>
+
+  <div class="search-container">
+    <span>⌕</span>
+    <input
+      type="search"
+      id="searchInput"
+      placeholder="Rechercher un jeu, une catégorie..."
+    >
+  </div>
+
+  <div class="filters" id="filters">
+    <button class="filter active" data-category="Tous">Tous</button>
+    <button class="filter" data-category="Stratégie">Stratégie</button>
+    <button class="filter" data-category="Ambiance">Ambiance</button>
+    <button class="filter" data-category="Cartes">Cartes</button>
+    <button class="filter" data-category="Réflexion">Réflexion</button>
+    <button class="filter" data-category="Coopératif">Coopératif</button>
+  </div>
+
+  <div class="game-grid" id="gameGrid"></div>
+
+</section>
+
+<section id="categories" class="categories">
+  <span class="eyebrow">EXPLORE</span>
+  <h2>Les univers du jeu</h2>
+  <div class="category-grid">
+    <div>♟️ <strong>Stratégie</strong></div>
+    <div>🃏 <strong>Cartes</strong></div>
+    <div>🧠 <strong>Réflexion</strong></div>
+    <div>🎭 <strong>Ambiance</strong></div>
+    <div>🤝 <strong>Coopération</strong></div>
+    <div>🏰 <strong>Aventure</strong></div>
+  </div>
+</section>
+
+</main>
+
+<div class="modal" id="gameModal">
+  <div class="modal-content">
+    <button class="modal-close" id="closeModal">✕</button>
+    <span class="eyebrow">GAME DETAILS</span>
+    <h2 id="modalTitle"></h2>
+    <p id="modalDescription"></p>
+    <div id="modalInfo"></div>
+    <h3>Comment jouer ?</h3>
+    <p id="modalRules"></p>
+  </div>
+</div>
+
+<footer>
+  <div class="logo">BOARD<span>VERSE</span></div>
+  <p>Une encyclopédie dédiée aux jeux de société.</p>
+  <small>BOARDVERSE © 2026</small>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
